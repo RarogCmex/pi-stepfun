@@ -1,0 +1,341 @@
+{
+  "data": [
+    {
+      "id": "step-tts-mini",
+      "object": "model",
+      "created": 1730983888,
+      "owned_by": "stepai",
+      "model_type": "语音合成"
+    },
+    {
+      "id": "step-asr",
+      "object": "model",
+      "created": 1733285399,
+      "owned_by": "stepai",
+      "model_type": "语音识别"
+    },
+    {
+      "id": "step-1o-turbo-vision",
+      "object": "model",
+      "created": 1738814327,
+      "owned_by": "stepai",
+      "model_type": "大语言模型",
+      "max_input_tokens": 32000,
+      "enable_vision_input": true,
+      "enable_reason": false,
+      "supported_protocols": [
+        "chat"
+      ]
+    },
+    {
+      "id": "step-1o-audio",
+      "object": "model",
+      "created": 1739960181,
+      "owned_by": "stepai",
+      "model_type": "实时语音"
+    },
+    {
+      "id": "step-tts-vivid",
+      "object": "model",
+      "created": 1744884095,
+      "owned_by": "stepai",
+      "model_type": "语音合成"
+    },
+    {
+      "id": "step-audio-2",
+      "object": "model",
+      "created": 1756369838,
+      "owned_by": "stepai",
+      "model_type": "实时语音"
+    },
+    {
+      "id": "step-audio-2-mini",
+      "object": "model",
+      "created": 1756369873,
+      "owned_by": "stepai",
+      "model_type": "实时语音"
+    },
+    {
+      "id": "step-audio-2-think",
+      "object": "model",
+      "created": 1757600219,
+      "owned_by": "stepai",
+      "model_type": "实时语音"
+    },
+    {
+      "id": "step-tts-2",
+      "object": "model",
+      "created": 1762143771,
+      "owned_by": "stepai",
+      "model_type": "语音合成"
+    },
+    {
+      "id": "dr-search-api",
+      "object": "model",
+      "created": 1765352628,
+      "owned_by": "stepai"
+    },
+    {
+      "id": "step-gui",
+      "object": "model",
+      "created": 1765960298,
+      "owned_by": "stepai",
+      "model_type": "大语言模型",
+      "max_input_tokens": 262144,
+      "enable_vision_input": true,
+      "enable_reason": true,
+      "supported_protocols": [
+        "chat",
+        "messages",
+        "responses"
+      ]
+    },
+    {
+      "id": "step-audio-r1.1",
+      "object": "model",
+      "created": 1768362461,
+      "owned_by": "stepai",
+      "model_type": "大语言模型"
+    },
+    {
+      "id": "step-3.5-flash",
+      "object": "model",
+      "created": 1769580037,
+      "owned_by": "stepai",
+      "model_type": "大语言模型",
+      "max_input_tokens": 262144,
+      "enable_vision_input": false,
+      "enable_reason": true,
+      "supported_protocols": [
+        "chat",
+        "messages"
+      ],
+      "reasoning_effort_support_list": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "id": "step-asr-1.1",
+      "object": "model",
+      "created": 1773309505,
+      "owned_by": "stepai",
+      "model_type": "语音识别"
+    },
+    {
+      "id": "step-asr-1.1-stream",
+      "object": "model",
+      "created": 1773309526,
+      "owned_by": "stepai",
+      "model_type": "语音识别"
+    },
+    {
+      "id": "step-3.5-flash-2603",
+      "object": "model",
+      "created": 1774708867,
+      "owned_by": "stepai",
+      "model_type": "大语言模型",
+      "max_input_tokens": 262144,
+      "enable_vision_input": false,
+      "enable_reason": true,
+      "supported_protocols": [
+        "chat",
+        "messages"
+      ],
+      "reasoning_effort_support_list": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "id": "stepaudio-2.5-tts",
+      "object": "model",
+      "created": 1775707009,
+      "owned_by": "stepai",
+      "model_type": "语音合成"
+    },
+    {
+      "id": "stepaudio-2.5-asr",
+      "object": "model",
+      "created": 1776062931,
+      "owned_by": "stepai",
+      "model_type": "语音识别"
+    },
+    {
+      "id": "stepaudio-2.5-asr-stream",
+      "object": "model",
+      "created": 1776062963,
+      "owned_by": "stepai",
+      "model_type": "语音识别"
+    },
+    {
+      "id": "stepaudio-2-asr-pro",
+      "object": "model",
+      "created": 1777111926,
+      "owned_by": "stepai",
+      "model_type": "语音识别"
+    },
+    {
+      "id": "step-router-v1",
+      "object": "model",
+      "created": 1777277978,
+      "owned_by": "stepai",
+      "model_type": "大语言模型",
+      "max_input_tokens": 262144,
+      "enable_vision_input": false,
+      "enable_reason": true,
+      "supported_protocols": [
+        "chat",
+        "messages",
+        "responses"
+      ]
+    },
+    {
+      "id": "stepaudio-2.5-chat",
+      "object": "model",
+      "created": 1777357216,
+      "owned_by": "stepai",
+      "model_type": "实时语音"
+    },
+    {
+      "id": "stepaudio-2.5-realtime",
+      "object": "model",
+      "created": 1777436067,
+      "owned_by": "stepai",
+      "model_type": "实时语音"
+    },
+    {
+      "id": "step-3.7-flash",
+      "object": "model",
+      "created": 1778485890,
+      "owned_by": "stepai",
+      "model_type": "大语言模型",
+      "max_input_tokens": 262144,
+      "enable_vision_input": true,
+      "enable_reason": true,
+      "supported_protocols": [
+        "chat",
+        "messages",
+        "responses"
+      ],
+      "reasoning_effort_support_list": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "id": "search-image",
+      "object": "model",
+      "created": 1782097445,
+      "owned_by": "stepai"
+    },
+    {
+      "id": "step-audio-r1.5",
+      "object": "model",
+      "created": 1782791216,
+      "owned_by": "stepai",
+      "model_type": "大语言模型"
+    },
+    {
+      "id": "stepaudio-3-asr-max",
+      "object": "model",
+      "created": 1788170838,
+      "owned_by": "stepai",
+      "model_type": "语音识别"
+    },
+    {
+      "id": "stepaudio-3.0-gen",
+      "object": "model",
+      "created": 1788262316,
+      "owned_by": "stepai",
+      "model_type": "语音合成"
+    },
+    {
+      "id": "stepaudio-3-music-preview",
+      "object": "model",
+      "created": 1788862934,
+      "owned_by": "stepai",
+      "model_type": "语音识别"
+    },
+    {
+      "id": "stepaudio-3-chat-preview",
+      "object": "model",
+      "created": 1788945019,
+      "owned_by": "stepai",
+      "model_type": "实时语音"
+    },
+    {
+      "id": "stepaudio-3-realtime-preview",
+      "object": "model",
+      "created": 1788945075,
+      "owned_by": "stepai",
+      "model_type": "实时语音"
+    },
+    {
+      "id": "stepaudio-3-tts",
+      "object": "model",
+      "created": 1788956925,
+      "owned_by": "stepai",
+      "model_type": "语音合成"
+    },
+    {
+      "id": "stepaudio-3-gen-preview",
+      "object": "model",
+      "created": 1788956968,
+      "owned_by": "stepai",
+      "model_type": "语音合成"
+    },
+    {
+      "id": "step-5-preview",
+      "object": "model",
+      "created": 1789564127,
+      "owned_by": "stepai",
+      "model_type": "大语言模型",
+      "max_input_tokens": 1024000,
+      "enable_vision_input": true,
+      "enable_reason": true,
+      "supported_protocols": [
+        "chat",
+        "messages",
+        "responses"
+      ],
+      "reasoning_effort_support_list": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "id": "stepaudio-3-gen",
+      "object": "model",
+      "created": 1793600153,
+      "owned_by": "stepai",
+      "model_type": "语音合成"
+    },
+    {
+      "id": "stepaudio-3-music",
+      "object": "model",
+      "created": 1795516226,
+      "owned_by": "stepai",
+      "model_type": "语音识别"
+    },
+    {
+      "id": "stepaudio-3-realtime",
+      "object": "model",
+      "created": 1795591888,
+      "owned_by": "stepai",
+      "model_type": "实时语音"
+    },
+    {
+      "id": "stepaudio-3-chat",
+      "object": "model",
+      "created": 1795601386,
+      "owned_by": "stepai",
+      "model_type": "实时语音"
+    }
+  ],
+  "object": "list"
+}

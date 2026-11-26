@@ -1,0 +1,74 @@
+{
+  "invalidApiKey": {
+    "status": 401,
+    "body": {
+      "error": {
+        "message": "Incorrect API key provided",
+        "type": "invalid_api_key"
+      }
+    }
+  },
+  "quotaExceeded": {
+    "status": 402,
+    "body": {
+      "error": {
+        "message": "You exceeded your current quota, please check your plan and billing details",
+        "type": "quota_exceeded"
+      }
+    }
+  },
+  "realNameRequired": {
+    "status": 403,
+    "body": {
+      "error": {
+        "message": "Identity verification is required to call this API. Complete identity verification at https://account.stepfun.com/security?action=realname, then retry your request.",
+        "type": "real_name_required"
+      }
+    }
+  },
+  "noActivePlan": {
+    "status": 400,
+    "body": {
+      "error": {
+        "message": "you have no active step plan subscription",
+        "type": "request_params_invalid"
+      }
+    }
+  },
+  "modelInvalid": {
+    "status": 404,
+    "body": {
+      "error": {
+        "message": "The model \"__pi_probe_definitely_not_a_model__\" does not exist or you do not have access to it.",
+        "type": "model_invalid"
+      }
+    }
+  },
+  "responsesNotEnabled": {
+    "status": 400,
+    "body": {
+      "error": {
+        "message": "this model is not enabled for the Responses API",
+        "type": "request_params_invalid"
+      }
+    }
+  },
+  "maxTokensZero": {
+    "status": 400,
+    "body": {
+      "error": {
+        "message": "Request param: max_tokens is invalid, recommended val is: >0",
+        "type": "input_invalid"
+      }
+    }
+  },
+  "rateLimit": {
+    "status": 429,
+    "body": {
+      "error": {
+        "message": "Rate limit exceeded",
+        "type": "rate_limit_exceeded"
+      }
+    }
+  }
+}
