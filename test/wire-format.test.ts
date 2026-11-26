@@ -201,10 +201,11 @@ describe("request shape common to every StepFun model", () => {
 
 describe("the user-content shape pi actually sends", () => {
   test("a text-only parts array is forwarded unchanged (no payload hook)", async () => {
-    // pi's agent sends user turns as [{type:"text",text:"…"}]. The docs' Chat
-    // API examples use a plain string, so this is the one seam the $0 research
-    // budget could not live-verify. Asserting the passthrough keeps the seam
-    // visible; live/check.ts has a bounded check that proves acceptance.
+    // pi's agent sends user turns as [{type:"text",text:"…"}]. Measured
+    // 2026-11-26 on the chat API via the documented-free step-gui Model Lab id:
+    // the same shape answered HTTP 200 with normal usage (build-ledger.json).
+    // Acceptance on the paid catalog models themselves was not re-proved (it
+    // needs a generation), but no rewrite is justified by the evidence.
     const body = await capture(model("step-3.5-flash"), {
       userContent: [{ type: "text", text: "Say hi." }],
     });
