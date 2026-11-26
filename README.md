@@ -161,6 +161,13 @@ Evidence outside this repo: `research/providers/stepfun/report.md`,
   key 401 clarified, `max_tokens:0` rejected 400, impossible model 404. One
   bounded call on the documented-free `step-gui` proved the parts-array wire
   shape. Spend: **$0** (`raw/build-ledger.json`).
+- **2026-11-26 real-pi pass (free half), isolated `HOME` + `PI_CODING_AGENT_DIR`:**
+  `pi install <repo>` succeeded; `pi --list-models` listed all six rows with
+  the measured windows (`1.0M`/`262.1K`/`32K`), `max-out 16.4K`, thinking
+  yes/no per row and image support where advertised; a deliberately dead key
+  produced the rewritten 401 sentence on stderr from `pi -p` (print mode).
+  Note pi itself hides an authenticated-provider-less catalog from
+  `--list-models`; setting any `STEPFUN_API_KEY` makes the provider visible.
 - **Offline (every commit):** `npm run typecheck` against pi 1.6.1 types and
   `npm test` — 80 tests, green, with the no-network preload.
 
