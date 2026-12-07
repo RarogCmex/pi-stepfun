@@ -9,7 +9,11 @@ import { normalizeContext } from "@earendil-works/pi-ai";
 import { CATALOG_BY_ID } from "../catalog.ts";
 import {
   API_KEYS_URL,
+  BASE_URL_ENV_VAR,
+  CHANNEL_ENV_VAR,
+  DEFAULT_CNY_PER_USD,
   DEFAULT_BASE_URL,
+  FX_ENV_VAR,
   PLAN_BASE_URL,
   PROVIDER_ID,
   UNMEASURED_MAX_TOKENS,
@@ -108,6 +112,41 @@ describe("api key auth", () => {
       }),
       undefined,
     );
+  });
+});
+
+describe("the suite is isolated from ambient environment switches", () => {
+  // A regression guard for test/no-network.ts. The provider reads these three
+  // variables through default arguments at call time, which is the correct
+  // runtime behaviour — so the preload must clear them, or a developer with
+  // `STEPFUN_CHANNEL=plan` exported sees two red tests that are not bugs.
+  // Asserted against the exported names rather than literals so a rename in
+  // models.ts cannot silently disable the isolation.
+  for (const name of [CHANNEL_ENV_VAR, BASE_URL_ENV_VAR, FX_ENV_VAR]) {
+    test(`${name} does not leak in from the shell`, () => {
+      assert.equal(
+        process.env[name],
+        undefined,
+        `${name} leaked into the test process; test/no-network.ts must delete it`,
+      );
+    });
+  }
+
+  test("the default base URL is therefore the pay-as-you-go endpoint", () => {
+    assert.equal(buildStepFunProvider(unused).baseUrl, DEFAULT_BASE_URL);
+  });
+
+  test("the default FX rate is the house rate, not a shell override", () => {
+    assert.equal(DEFAULT_CNY_PER_USD, 6.7252);
+    // step-5-preview lists ¥7 / ¥20 / ¥0.7 per 1M; at the house rate those are
+    // 1.040861 / 2.973889 / 0.104086 USD. A shell override would move all three.
+    const cost = buildStepFunProvider(unused).getModels()[0].cost;
+    assert.deepEqual(cost, {
+      input: 1.040861,
+      output: 2.973889,
+      cacheRead: 0.104086,
+      cacheWrite: 0,
+    });
   });
 });
 
