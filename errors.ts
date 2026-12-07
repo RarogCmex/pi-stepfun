@@ -12,9 +12,9 @@
  *   - HTTP 403 `real_name_required` — the account has not completed real-name
  *     verification → the verification URL from the body.
  *   - HTTP 402 `quota_exceeded` — the account has no usable balance on the
- *     selected channel. Measured on a probe account whose
- *     entire balance was voucher credit (cash zero), and `/v1`
- *     inference answered 402 while the Step Plan channel served the same key.
+ *     selected channel. Measured on a probe account whose entire balance was
+ *     voucher credit (cash balance zero): `/v1` inference answered 402 while
+ *     the Step Plan channel served the same key.
  *     So this names both channels instead of telling the user to rotate a key
  *     that was accepted.
  *   - HTTP 400 `request_params_invalid` "you have no active step plan

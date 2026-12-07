@@ -16,7 +16,8 @@ npm run live                 # free-by-construction live checks (needs a key)
 npm run live -- --billed     # + three bounded generations
 ```
 
-Install into pi as usual (`pi install <this directory>`); the manifest entry is
+Install into pi as usual (`pi install git:github.com/RarogCmex/pi-stepfun@main`,
+or `pi install ./` from a checkout); the manifest entry is
 `pi.extensions: ["./index.ts"]`.
 
 ## Auth, channels, endpoints
@@ -162,7 +163,7 @@ Evidence outside this repo: `research/providers/stepfun/report.md`,
   bounded call on the documented-free `step-gui` proved the parts-array wire
   shape. Spend: **$0** (`raw/build-ledger.json`).
 - **2026-11-26 real-pi pass (free half), isolated `HOME` + `PI_CODING_AGENT_DIR`:**
-  `pi install <repo>` succeeded; `pi --list-models` listed all six rows with
+  `pi install git:github.com/RarogCmex/pi-stepfun@main` succeeded; `pi --list-models` listed all six rows with
   the measured windows (`1.0M`/`262.1K`/`32K`), `max-out 16.4K`, thinking
   yes/no per row and image support where advertised; a deliberately dead key
   produced the rewritten 401 sentence on stderr from `pi -p` (print mode).
