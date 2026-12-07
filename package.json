@@ -1,6 +1,6 @@
 {
   "name": "@rarogcmex/pi-stepfun",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "StepFun (阶跃星辰) provider for pi — curated CNY catalog, reasoning_effort thinking control, pay-as-you-go / Step Plan channel switch, /login, and a readable auth/quota error layer.",
   "type": "module",
   "license": "MIT",
